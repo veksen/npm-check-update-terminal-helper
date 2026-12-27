@@ -5,6 +5,18 @@
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>npx npm-check-updates helper</title>
+    <!-- Counts visitors without cookies. "copied" says that someone used the page, never what they copied. -->
+    <script
+      async
+      src="https://analytics.sirois.xyz/script.js"
+      data-website-id="c4bc8621-c53b-4877-ace5-43e21da1bd30"
+      data-domains="npx-ncu-helper.netlify.app"
+    ></script>
+    <script>
+      document.addEventListener("copy", () => window.umami?.track("copied"), {
+        once: true,
+      })
+    </script>
   </head>
   <body>
     <div id="root"></div>
